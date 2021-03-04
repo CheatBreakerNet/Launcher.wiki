@@ -1,4 +1,4 @@
-If you are using an **Intel HD Graphics 3000 (or lower) GPU (on Windows)**, you probably experienced CB crashing on startup from our launcher.
+If you are using an **Intel HD Graphics 3000 (or below) GPU (on Windows)**, you probably experienced CB crashing on startup from our launcher.
 
 This is a well known issue with **Minecraft running on JRE versions above `8u51`**. Our launcher uses **`JRE 8u111`** by default, thus making it **incompatible with anything below Intel HD Graphics 4000**.
 
