@@ -1,0 +1,10 @@
+If you are using an **Intel HD Graphics 3000 (or lower) GPU (on Windows)**, you probably experienced CB crashing on startup from our launcher.
+
+This is a well known issue with **Minecraft running on JRE versions above `8u51`**. Our launcher uses **`JRE 8u111`** by default, thus making it **incompatible with anything below Intel HD Graphics 4000**.
+
+**Beta 9 of our launcher will fix this issue, but until then, here's a temporary fix:**
+
+1. Download [`JRE 8u51`](http://download.offlinecheatbreaker.com/Launcher/jre/Windows/8u51/jre.zip)
+2. Go to `%appdata%\Offline CheatBreaker\jre` and delete all the contents of that folder
+3. Extract the contents of the JRE you download (**in step one**) into the `%appdata%\Offline CheatBreaker\jre` folder
+4. Open our launcher and launch CB
