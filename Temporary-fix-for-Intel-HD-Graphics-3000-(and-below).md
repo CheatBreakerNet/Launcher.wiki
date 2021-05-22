@@ -2,7 +2,7 @@ If you are using an **Intel HD Graphics 3000 (or below) GPU (on Windows)**, you 
 
 This is a well known issue with **Minecraft running on JRE versions above `8u51`**. Our launcher uses **`JRE 8u111`** by default, thus making it **incompatible with anything below Intel HD Graphics 4000**.
 
-**Beta 9 of our launcher will fix this issue, but until then, here's a temporary fix:**
+**One of our next launcher updates will fix this issue, but until then, here's a temporary fix:**
 
 1. Download [`JRE 8u51`](http://download.offlinecheatbreaker.com/Launcher/jre/Windows/8u51/jre.zip)
 2. Go to `%appdata%\Offline CheatBreaker\jre` and delete all the contents of that folder
