@@ -4,7 +4,7 @@ This is a well known issue with **Minecraft running on JRE versions above `8u51`
 
 **One of our next launcher updates will fix this issue, but until then, here's a temporary fix:**
 
-1. Download [`JRE 8u51`](http://download.offlinecheatbreaker.com/Launcher/jre/Windows/8u51/jre.zip)
+1. Download [`JRE 8u51`](https://download.offlinecheatbreaker.com/Launcher/jre/Windows/8u51/jre.zip)
 2. Go to `%appdata%\Offline CheatBreaker\jre` and delete all the contents of that folder
 3. Extract the contents of the **`jre.zip`** file you download (**in step one**) into the `%appdata%\Offline CheatBreaker\jre` folder
 4. Open our launcher and launch CB
