@@ -15,7 +15,7 @@ And a second button to download Offline CheatBreaker in case the user doesn't ha
 
 ## Setup - Premade
 
-- Copy paste the [example below](https://github.com/ShonP40/Website/wiki/Connect-with-CheatBreaker#example) into your website's home page
+- Copy paste the [example below](https://github.com/Offline-CheatBreaker/Launcher/wiki/Connect-with-CheatBreaker#example) into your website's home page
 - Replace the end of the URI (`server.ip`) with your server's IP/domain
 - Modify the CSS to place it in the exact spot you want
 
