@@ -109,6 +109,17 @@ And a second button to download Offline CheatBreaker in case the user doesn't ha
 </html>
 ```
 
+## Siri Shortcuts
+If you're using macOS Monterey (or newer), you can create custom Siri Shortcuts and pin them to your menu bar or a keyboard shortcut to connect to your favorite servers quickly
+
+- Open the `Shortcuts` app
+- Create a new shortcut
+- Add a `URL` action and paste `offline-cheatbreaker://connect/server.ip` into it
+- Replace the end of the URI (`server.ip`) with your server's IP/domain
+- Add an `Open URL` action and make sure that its linked to the `URL` action
+
+Note: The first time you run the shortcut, you'll be asked to allow it to open the Offline CheatBreaker launcher.
+
 ## Advanced usage
 The `Connect with CheatBreaker` feature can also be used from `Terminal`/`CMD` which allows creating quick server connect shortcuts using scripts
 
