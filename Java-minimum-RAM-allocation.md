@@ -1,4 +1,4 @@
-### 32-bit Java installations on Windows could set your minimum RAM allocation to `512MB` while CB requires it to be set to `1024MB`
+32-bit Java installations on Windows could set your minimum RAM allocation to `512MB` while CB requires it to be set to `1024MB`
 
 **Follow this guide to change your minimum Java RAM allocation:**
 
