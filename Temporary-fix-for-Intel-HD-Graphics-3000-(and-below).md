@@ -9,4 +9,4 @@ This is a well known issue with **Minecraft running on JRE versions above `8u51`
 3. Extract the contents of the **`jre.zip`** file you download (**in step one**) into the `%appdata%\Offline CheatBreaker\jre` folder
 4. Open our launcher and launch CB
 
-If you ever get a new GPU, you should switch back to the original JRE (that came with the launcher) by either reinstalling CB completely, or by downloading [`JRE 8u111`](https://downloads.offlinecheatbreaker.com/jre/Windows/8u111/jre.zip) and following the steps above.
+If you ever get a new GPU, you should switch back to the original JRE (that came with the launcher) by either reinstalling CB completely, or by downloading [`JRE 8u111`](https://downloads.offlinecheatbreaker.com/jre/Windows/8u111/jre.zip) and following steps 2-4 again.
