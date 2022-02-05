@@ -13,6 +13,10 @@ Using this feature will allow players to connect to servers in a faster & easier
 
 And a second button to download Offline CheatBreaker in case the user doesn't have it installed
 
+The URI can take both a server IP and a version (for example: `offline-cheatbreaker://connect/server.ip/1.7`)
+
+If you don't specify a version, the launcher will use the version currently selected in the launch button
+
 ## Setup - Premade
 
 - Copy paste the [example below](https://github.com/Offline-CheatBreaker/Launcher/wiki/Connect-with-CheatBreaker#example) into your website's home page
