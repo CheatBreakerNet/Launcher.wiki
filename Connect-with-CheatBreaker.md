@@ -17,6 +17,8 @@ The URI can take both a server IP and a version (for example: `offline-cheatbrea
 
 If you don't specify a version, the launcher will use the version currently selected in the launch button
 
+<u>As a side note</u>, we're also providing a redirect on our website that can be useful if you want to embed the `Connect with CheatBreaker` button on your Discord server (for example: `https://offlinecheatbreaker.com/connect?ip=server.ip` or `https://offlinecheatbreaker.com/connect?ip=server.ip&ver=1.7`)
+
 ## Setup - Premade
 
 - Copy paste the [example below](https://github.com/Offline-CheatBreaker/Launcher/wiki/Connect-with-CheatBreaker#example) into your website's home page
