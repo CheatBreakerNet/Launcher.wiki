@@ -1,6 +1,8 @@
-**A quick and easy way to join servers.**
+<h2 align="center">A quick and easy way to join servers.</h1>
 
-![Connect with CheatBreaker](https://user-images.githubusercontent.com/13995143/131248369-de520468-a89a-4b95-b698-ffcd7e8e777e.png)
+<p align="center">
+    <a href="https://offlinecheatbreaker.com"><img src="https://user-images.githubusercontent.com/13995143/131248369-de520468-a89a-4b95-b698-ffcd7e8e777e.png"></a>
+</p>
 
 Using the `Connect with CheatBreaker` feature will allow players to connect to servers in a faster & easier way (especially if this is their first time finding the server)
 
