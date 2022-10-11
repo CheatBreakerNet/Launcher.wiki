@@ -1,4 +1,4 @@
-<h2 align="center">A quick and easy way to join servers.</h1>
+<h3 align="center">A quick and easy way to join servers</h3>
 
 <p align="center">
     <a href="https://offlinecheatbreaker.com"><img src="https://user-images.githubusercontent.com/13995143/131248369-de520468-a89a-4b95-b698-ffcd7e8e777e.png"></a>
