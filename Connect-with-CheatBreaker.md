@@ -2,9 +2,7 @@
 
 ![Connect with CheatBreaker](https://user-images.githubusercontent.com/13995143/131248369-de520468-a89a-4b95-b698-ffcd7e8e777e.png)
 
-With the release of our new Beta 10 launcher, we introduced a new feature called `Connect with CheatBreaker`
-
-Using this feature will allow players to connect to servers in a faster & easier way (especially if this is their first time finding the server)
+Using the `Connect with CheatBreaker` feature will allow players to connect to servers in a faster & easier way (especially if this is their first time finding the server)
 
 
 ## Overview
