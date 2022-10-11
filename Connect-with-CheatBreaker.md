@@ -7,7 +7,7 @@
 Using the `Connect with CheatBreaker` feature will allow players to connect to servers in a faster & easier way (especially if this is their first time finding the server)
 
 
-## Overview
+<h2 align="center">Overview</h2>
 
 `Connect with CheatBreaker` consists of a button that links to our launcher's URI: `offline-cheatbreaker://`
 
@@ -19,20 +19,21 @@ If you don't specify a version, the launcher will use the version currently sele
 
 <u>As a side note</u>, we're also providing a redirect on our website that can be useful if you want to embed the `Connect with CheatBreaker` button on your Discord server (for example: `https://offlinecheatbreaker.com/connect?ip=server.ip` or `https://offlinecheatbreaker.com/connect?ip=server.ip&ver=1.7`)
 
-## Setup - Premade
+<h2 align="center">Setup - Premade</h2>
 
 - Copy paste the [example below](https://github.com/Offline-CheatBreaker/Launcher/wiki/Connect-with-CheatBreaker#example) into your website's home page
 - Replace the end of the URI (`server.ip`) with your server's IP/domain
 - Modify the CSS to place it in the exact spot you want
 
-## Setup - Custom
+<h2 align="center">Setup - Custom</h2>
 
 - Place a button/text element on your website
 - Add `href="offline-cheatbreaker://connect/server.ip"` to it
 - Replace the end of the URI (`server.ip`) with your server's IP/domain
 - You may also add a second button/text element below the connect one and link it to our website (just in case the user doesn't have Offline CheatBreaker)
 
-## Example
+<h2 align="center">Example</h2>
+
 ```html
 <html>
 
@@ -115,7 +116,8 @@ If you don't specify a version, the launcher will use the version currently sele
 </html>
 ```
 
-## Siri Shortcuts
+<h2 align="center">Siri Shortcuts</h2>
+
 If you're using macOS Monterey (or newer), you can create custom Siri Shortcuts and pin them to your menu bar or a keyboard shortcut to connect to your favorite servers quickly
 
 - Open the `Shortcuts` app
@@ -126,7 +128,8 @@ If you're using macOS Monterey (or newer), you can create custom Siri Shortcuts 
 
 Note: The first time you run the shortcut, you'll be asked to allow it to open the Offline CheatBreaker launcher.
 
-## Advanced usage
+<h2 align="center">Advanced usage</h2>
+
 The `Connect with CheatBreaker` feature can also be used from `Terminal`/`CMD` which allows creating quick server connect shortcuts using scripts
 
 - Open `Terminal`/`CMD`
