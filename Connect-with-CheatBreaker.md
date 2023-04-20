@@ -9,28 +9,28 @@ Using the `Connect with CheatBreaker` feature will allow players to connect to s
 
 <h2 align="center">Overview</h2>
 
-`Connect with CheatBreaker` consists of a button that links to our launcher's URI: `offline-cheatbreaker://`
+`Connect with CheatBreaker` consists of a button that links to our launcher's URI: `cheatbreaker://`
 
-And a second button to download Offline CheatBreaker in case the user doesn't have it installed
+And a second button to download CheatBreaker in case the user doesn't have it installed
 
-The URI can take both a server IP and a version (for example: `offline-cheatbreaker://connect/server.ip/1.7`)
+The URI can take both a server IP and a version (for example: `cheatbreaker://connect/server.ip/1.7`)
 
 If you don't specify a version, the launcher will use the version currently selected in the launch button
 
-<u>As a side note</u>, we're also providing a redirect on our website that can be useful if you want to embed the `Connect with CheatBreaker` button on your Discord server (for example: `https://offlinecheatbreaker.com/connect?ip=server.ip` or `https://offlinecheatbreaker.com/connect?ip=server.ip&ver=1.7`)
+<u>As a side note</u>, we're also providing a redirect on our website that can be useful if you want to embed the `Connect with CheatBreaker` button on your Discord server (for example: `https://cheatbreaker.net/connect?ip=server.ip` or `https://cheatbreaker.net/connect?ip=server.ip&ver=1.7`)
 
 <h2 align="center">Setup - Premade</h2>
 
-- Copy paste the [example below](https://github.com/Offline-CheatBreaker/Launcher/wiki/Connect-with-CheatBreaker#example) into your website's home page
+- Copy paste the [example below](https://github.com/CheatBreakerNet/Launcher/wiki/Connect-with-CheatBreaker#example) into your website's home page
 - Replace the end of the URI (`server.ip`) with your server's IP/domain
 - Modify the CSS to place it in the exact spot you want
 
 <h2 align="center">Setup - Custom</h2>
 
 - Place a button/text element on your website
-- Add `href="offline-cheatbreaker://connect/server.ip"` to it
+- Add `href="cheatbreaker://connect/server.ip"` to it
 - Replace the end of the URI (`server.ip`) with your server's IP/domain
-- You may also add a second button/text element below the connect one and link it to our website (just in case the user doesn't have Offline CheatBreaker)
+- You may also add a second button/text element below the connect one and link it to our website (just in case the user doesn't have CheatBreaker)
 
 <h2 align="center">Example</h2>
 
@@ -109,8 +109,8 @@ If you don't specify a version, the launcher will use the version currently sele
 </style>
 
 <body>
-    <a href="offline-cheatbreaker://connect/server.ip" class="cheatbreaker cheatbreaker-connect"><i class="fa fa-globe"></i><span> Connect with CheatBreaker</span></a>
-    <a href="https://offlinecheatbreaker.com" target="_blank"class="cheatbreaker cheatbreaker-download"><i class="fa fa-download"></i><span> Don't have CheatBreaker?</span></a>
+    <a href="cheatbreaker://connect/server.ip" class="cheatbreaker cheatbreaker-connect"><i class="fa fa-globe"></i><span> Connect with CheatBreaker</span></a>
+    <a href="https://cheatbreaker.net" target="_blank"class="cheatbreaker cheatbreaker-download"><i class="fa fa-download"></i><span> Don't have CheatBreaker?</span></a>
 </body>
 
 </html>
@@ -122,17 +122,17 @@ If you're using macOS Monterey (or newer), you can create custom Siri Shortcuts 
 
 - Open the `Shortcuts` app
 - Create a new shortcut
-- Add a `URL` action and paste `offline-cheatbreaker://connect/server.ip` into it
+- Add a `URL` action and paste `cheatbreaker://connect/server.ip` into it
 - Replace the end of the URI (`server.ip`) with your server's IP/domain
 - Add an `Open URL` action and make sure that its linked to the `URL` action
 
-Note: The first time you run the shortcut, you'll be asked to allow it to open the Offline CheatBreaker launcher.
+Note: The first time you run the shortcut, you'll be asked to allow it to open the CheatBreaker launcher.
 
 <h2 align="center">Advanced usage</h2>
 
 The `Connect with CheatBreaker` feature can also be used from `Terminal`/`CMD` which allows creating quick server connect shortcuts using scripts
 
 - Open `Terminal`/`CMD`
-- Type `open "offline-cheatbreaker://connect/server.ip"` (macOS) / `start offline-cheatbreaker://connect/server.ip` (Windows) / `xdg-open "offline-cheatbreaker://connect/server.ip"` (Linux)
+- Type `open "cheatbreaker://connect/server.ip"` (macOS) / `start cheatbreaker://connect/server.ip` (Windows) / `xdg-open "cheatbreaker://connect/server.ip"` (Linux)
 - Replace the end of the URI (`server.ip`) with your server's IP/domain
 - Hit `Return`/`Enter`
