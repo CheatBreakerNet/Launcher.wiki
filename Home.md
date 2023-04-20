@@ -1,1 +1,1 @@
-Welcome to the Offline CheatBreaker Launcher wiki!
+Welcome to the CheatBreaker Launcher wiki!
