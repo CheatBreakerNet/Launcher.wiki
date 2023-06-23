@@ -1,10 +1,10 @@
-<h3 align="center">A quick and easy way to join servers</h3>
+<h3 align="center">A quick and easy way to join servers or launch specific branches</h3>
 
 <p align="center">
     <img src="https://user-images.githubusercontent.com/13995143/131248369-de520468-a89a-4b95-b698-ffcd7e8e777e.png">
 </p>
 
-Using the `Connect with CheatBreaker` feature will allow players to connect to servers in a faster & easier way (especially if this is their first time finding the server)
+Using the `Connect with CheatBreaker` feature allows players to connect to servers or specific branches in a faster & easier way
 
 
 <h2 align="center">Overview</h2>
@@ -18,6 +18,8 @@ The URI can take both a server IP and a version (for example: `cheatbreaker://co
 If you don't specify a version, the launcher will use the version currently selected in the launch button
 
 <u>As a side note</u>, we're also providing a redirect on our website that can be useful if you want to embed the `Connect with CheatBreaker` button on your Discord server (for example: `https://cheatbreaker.net/connect?ip=server.ip` or `https://cheatbreaker.net/connect?ip=server.ip&ver=1.7`)
+
+`Connect with CheatBreaker` also supports launching a specific branch (for example: `cheatbreaker://launch/<branch name / automatic>/<version> (optional)`, e.g: `cheatbreaker://launch/master/1.7`)
 
 <h2 align="center">Setup - Premade</h2>
 
